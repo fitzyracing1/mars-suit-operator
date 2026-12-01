@@ -1,0 +1,20 @@
+# Curiosity REMS ENV excerpt — rover environment, NOT suit telemetry.
+source_kind: rover_environment
+source_name: msl-rems-sol15-env-excerpt
+time_column: TIMESTAMP
+time_unit: s
+fill_below: -900
+columns:
+  BAROCAP_PRESSURE_1_PA:
+    field: env_pressure_kpa
+    unit: Pa
+    scale: 0.001
+  BAROCAP_PRESSURE_2_PA:
+    field: env_pressure_kpa
+    unit: Pa
+    scale: 0.001
+  BOOM1_AIR_TEMP_K:
+    field: env_temp_c
+    unit: K
+    scale: 1.0
+    offset: -273.15
