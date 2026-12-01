@@ -1,0 +1,18 @@
+# ISS cabin / habitat readings — NOT spacesuit telemetry, NOT a Mars suit.
+source_kind: iss_cabin
+source_name: iss-live-cabin
+time_column: time_s
+time_unit: s
+columns:
+  cabin_pressure_torr:
+    field: cabin_pressure_torr
+    unit: torr
+  cabin_ppco2_torr:
+    field: cabin_ppco2_torr
+    unit: torr
+  cabin_ppo2_torr:
+    field: cabin_ppo2_torr
+    unit: torr
+  cabin_temp_c:
+    field: cabin_temp_c
+    unit: C

@@ -1,0 +1,28 @@
+# Generic user or phone-robot ingest log. Set source_kind honestly.
+# Map whatever column names your ingest file actually uses.
+source_kind: user_log
+source_name: user-or-phone-robot-ingest
+time_column: time_s
+time_unit: s
+columns:
+  time_s:
+    field: last_crew_input_s
+    unit: s
+  suit_pressure_kpa:
+    field: suit_pressure_kpa
+    unit: kPa
+  ppco2_mmhg:
+    field: ppco2_mmhg
+    unit: mmHg
+  heart_rate_bpm:
+    field: heart_rate_bpm
+    unit: bpm
+  battery_wh:
+    field: battery_wh
+    unit: Wh
+  x_m:
+    field: position_x_m
+    unit: m
+  y_m:
+    field: position_y_m
+    unit: m

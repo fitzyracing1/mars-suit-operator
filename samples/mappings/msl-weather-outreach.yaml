@@ -1,0 +1,18 @@
+# CAB/NASA outreach daily weather. Rover environment, NOT suit telemetry.
+# Pressure in this feed is in pascals; temperatures are in Celsius.
+source_kind: rover_environment
+source_name: curiosity-rems-outreach-weather
+time_column: sol
+time_unit: s
+columns:
+  pressure:
+    field: env_pressure_kpa
+    unit: Pa
+    scale: 0.001
+    missing: ["", "--"]
+  min_temp:
+    field: env_temp_c
+    unit: C
+    missing: ["", "--"]
+  atmo_opacity:
+    field: env_dust_opacity
